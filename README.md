@@ -45,7 +45,7 @@ Windows overlay for **[Dragon Quest Monsters: The Withered World](https://store.
 |---|---|
 | **DQM: The Withered World Windows Tool (42 options)** | [nulltrainer](https://nulltrainer.com/dragon-quest-monsters-withered-world-cheat) |
 | **Game on Steam** | [DQM: The Withered World — Steam](https://store.steampowered.com/app/3681610/) |
-| **Full Option List** | [See Gist →](https://gist.github.com/vk-chase/cd9474f6acf8ad3574a54df2282adad4) |
+| **Full Option List** | [See Gist →](https://gist.github.com/pedrohx077/a229e0791ad76c397b408d0d7459d09b) |
 
 ---
 
